@@ -1,3 +1,4 @@
+// [AgenticWebIDE] NewFeature: Add empty.md files 
 export function speakText(text: string): void {
   if ('speechSynthesis' in window) {
     window.speechSynthesis.cancel();
