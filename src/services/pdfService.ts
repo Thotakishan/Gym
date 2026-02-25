@@ -1,3 +1,4 @@
+// [AgenticWebIDE] NewFeature: Add empty.md files 
 import { FitnessPlan } from './geminiService';
 
 export function generatePDF(plan: FitnessPlan, profileName: string): void {
